@@ -6,12 +6,9 @@
 
 # Introduction
 
----
 
-**This project specializes in online learning, a method of machine learning.**
-
-<aside>
-<img src="https://app.notion.com/icons/book_green.svg" alt="https://app.notion.com/icons/book_green.svg" width="40px" />
+> **This project specializes in online learning, a method of machine learning.**
+>
 
 <u>**Online Learning</u> :**  A method in which new data arrives in a sequential order, each step  helps the algorithm to make better prediction. Instead of training with the entire dataset from the start.
 
@@ -21,24 +18,21 @@
 
 # Implementation
 
----
 
 ## 1. Sparse Synthetic Dataset
 
----
 
 The sparse synthetic dataset is a random generated dataset where the majority of the elements are irrelevant to the actual labeling rule.
 
 In this project we will test the algorithms in the dimensions of d=[10 , 100 , 1000, 5000] where only 5 of those determine the label. Both Perceptron and Winnow are primarily designed for binary feature representations. Therefore the dataset will be a binary classification of 0s and 1s.
 
-<aside>
-<img src="https://app.notion.com/icons/tag_pink.svg" alt="https://app.notion.com/icons/tag_pink.svg" width="40px" />
 
-<u>**Label Rule**</u> : Since the dataset is filled with 0s and 1s, by checking the first k features :
+> <u>**Label Rule**</u> : Since the dataset is filled with 0s and 1s, by checking the first k features :
+>
+> → $y=1 \text{ , if } (x_1+x_2+x_3+\dots +x_k ) \ge 1$
+> →  else $y=0$
+>
 
-→ $y=1 \text{ , if } (x_1+x_2+x_3+\dots +x_k ) \ge 1$
-
-→  else $y=0$
 
 </aside>
 
@@ -46,32 +40,24 @@ This rule leaves the rest of the features unusable, they are noise to confuse th
 
 <u>**Example Dataset with 10 features (k=5) + Y as label :**</u>
 
-| X0 | 0 | 0 |
-| --- | --- | --- |
-| X1 | 1 | 0 |
-| X2 | 0 | 0 |
-| X3 | 0 | 0 |
-| X4 | 1 | 0 |
-| X5 | 0 | 0 |
-| X6 | 0 | 0 |
-| X7 | 1 | 1 |
-| X8 | 0 | 0 |
-| X9 | 0 | 1 |
-| Y | 1 | 0 |
+| X0  |  X1 | X2  | X3  |  X4 |  X5 |  X6 |  X7 |  X8 |  X9 |   Y |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  0  |  1  |  0  |  0  |  1  |  0  |  0  |  1  |  0  |  0  |  1  |
+|  0  |  0  |  0  |  0  |  0  |  0  |  0  |  1  |  0  |  1  |  0  |
+
+
+
 
 **The winnow predicts 1 if**    $\sum x_{i} \cdot w_{i} \gt \Theta$    , where $\Theta$ is the threshold
 
 ---
 
-> The OR rule helps the winnow develop the relevant weights when it encounters a mistake.  Let the threshold θ equal to d, the weights equal to ones and the k-relevant features have at least one feature equal to 1 *(take for example the first line of the dataset above).* The prediction will be false since  $\sum = 3 \lt \Theta$ , in this case the relevant weight will be promoted.
+> The OR rule helps the winnow develop the relevant weights when it encounters a mistake.  Let the threshold θ equal to d, the weights equal to ones and the k-relevant features have at least one feature equal to 1 *(take for example the first line of the dataset above).* The prediction will be false since  $\sum = 3 \gt \Theta$ , in this case the relevant weight will be promoted.
 > 
 
 ## 2. Perceptron Algorithm
 
----
 
-<aside>
-<img src="https://app.notion.com/icons/circle-alternate_blue.svg" alt="https://app.notion.com/icons/circle-alternate_blue.svg" width="40px" />
 
 **The perceptron algorithm is a binary classifier, using additive weight updates.** 
 
@@ -110,10 +96,6 @@ The threshold is at 0, with an output of 0 or 1.
 
 ## 3. Winnow Algorithm
 
----
-
-<aside>
-<img src="https://app.notion.com/icons/circle-alternate_green.svg" alt="https://app.notion.com/icons/circle-alternate_green.svg" width="40px" />
 
 **The winnow algorithm is a binary classifier, using multiplicative weight updates.**
 
@@ -148,8 +130,6 @@ After calculating the score, the algorithm checks the predictions. If there is a
 The multiplicative weights appear to be having exponential growth or decrease to determine the noise in the dataset.
 
 # Results
-
----
 
 The winnow algorithm as expected produces less cumulative mistakes next to the perceptron. Both algorithms were tested with these factors.
 
