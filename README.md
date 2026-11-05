@@ -1,8 +1,5 @@
 # Project 1 : Online Learning - Perceptron vs Winnow
 
-***Natalia Krikelli***
-
----
 
 # Introduction
 
@@ -27,9 +24,10 @@ The sparse synthetic dataset is a random generated dataset where the majority of
 In this project we will test the algorithms in the dimensions of d=[10 , 100 , 1000, 5000] where only 5 of those determine the label. Both Perceptron and Winnow are primarily designed for binary feature representations. Therefore the dataset will be a binary classification of 0s and 1s.
 
 
-> <u>**Label Rule**</u> : Since the dataset is filled with 0s and 1s, by checking the first k features :
+> <u>**Label Rule**</u> : Since the dataset is filled with 0s and 1s, by checking the first k features:
 >
 > → $y=1 \text{ , if } (x_1+x_2+x_3+\dots +x_k ) \ge 1$
+> 
 > →  else $y=0$
 >
 
