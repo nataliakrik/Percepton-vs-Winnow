@@ -26,7 +26,7 @@ In this project we will test the algorithms in the dimensions of d=[10 , 100 , 1
 
 > <u>**Label Rule**</u> : Since the dataset is filled with 0s and 1s, by checking the first k features:
 >
-> → $y=1 \text{ , if } (x_1+x_2+x_3+\dots +x_k ) \ge 1$
+→ $`y=1 \text{ , if } (x_1+x_2+x_3+\dots +x_k ) \ge 1`$
 > 
 > →  else $y=0$
 >
@@ -165,7 +165,9 @@ $$
 \underbrace{\rightarrow}_{ \text{a difference of 80} }
 322 
 \\
-----------------------
+$$
+
+$$
 \space \\
 
 19 \underbrace{\rightarrow}_{ \text{a difference of 24} }
