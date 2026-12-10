@@ -140,7 +140,6 @@ Tuning the **samples** and the **k-Relative features** to a fixed amount of 2000
 ### Single run
 
 <aside>
-<img src="https://app.notion.com/icons/seed_lightgray.svg" alt="https://app.notion.com/icons/seed_lightgray.svg" width="40px" />
 
 *The table below describes the number of cumulative mistakes for each algorithm on different dimensions using <u>**seed = 42**</u>.*
 
@@ -185,10 +184,7 @@ A single run with a fixed seed of 42 isn’t enough to define the performance of
 - $O (k\cdot \log{d})$          for Winnow,  but since $k=5$ is fixed we get $O (\log{d})$
 
 <aside>
-<img src="https://app.notion.com/icons/seed_lightgray.svg" alt="https://app.notion.com/icons/seed_lightgray.svg" width="40px" />
-
 *The tables below describes the number of cumulative mistakes for each algorithm on different dimensions using <u>**random generated seeds**</u> over the span of 20 runs*
-
 </aside>
 
 Perceptron
