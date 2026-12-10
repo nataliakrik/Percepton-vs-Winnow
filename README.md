@@ -232,9 +232,11 @@ $$
 Lets calculate for $M = [16.6 ,100.3, 122.5 ,129.0]$ and $d=[ 10 , 100 , 1000 , 5000]$ 
 
 $$
-\frac{16.6}{10} \approx 1.66 \le C \\ \ \\
-\frac{100.3}{100} \approx 1.00 \le C \\ \ \\
-\frac{122.5}{1000} \approx 0.12 \le C \\ \ \\
+\frac{16.6}{10} \approx 1.66 \le C \Rightarrow
+\frac{100.3}{100} \approx 1.00 \le C 
+$$
+$$
+\frac{122.5}{1000} \approx 0.12 \le C \Rightarrow
 \frac{129}{5000} \approx 0.02 \le C
 $$
 
